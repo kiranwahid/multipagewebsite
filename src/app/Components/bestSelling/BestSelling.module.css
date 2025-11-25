@@ -1,0 +1,96 @@
+.bestSelling{
+    width: 100%;
+    padding-top: 5.4375rem;
+    text-align: center;
+}
+
+.bestSelling h1{
+    font-size: 3.75rem;
+    color: #365567;
+    font-weight: 600;
+    line-height: 4.4375rem;
+}
+
+.bestSelling p{
+    font-size: 1.5rem;
+    color: #486d78;
+}
+
+.embla{
+    overflow: hidden;
+    margin-top: 3.3125rem;
+}
+
+.embla__container{
+    display: flex;
+}
+
+.embla__container{
+    display: flex;
+}
+
+.embla__slide{
+display: flex;
+flex-direction: column;
+}
+
+.cardImg{
+    width: 21.3125rem;
+    height: 24.4375rem;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    margin-right: 5.4375rem;
+}
+
+.image{
+    width: 371px;
+    height: 606px;
+    &:hover{
+        transform: scale(1.03);
+    }
+}
+
+.cardText{
+    width: 21.3125rem;
+}
+
+.cardText h1{
+    font-size: 1.5625rem;
+    color: black;
+    font-weight: 500;
+}
+
+.cardText pre{
+    font-size: 1.5625rem;
+    color: black;  
+}
+
+.rating{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.star{
+    display: inline-block;
+    margin-top: -3px;
+}
+
+.bestSelling button{
+    width: 16.0625rem;
+    height: 3.125rem;
+    font-size: 1.5625rem;
+    background-color: transparent;
+    border: 2px solid #365567;
+    color: #365567;
+    margin-top: 2.6875rem;
+    margin-bottom: 4.3125rem;
+    border-radius: .375rem;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.bestSelling button:hover{
+    background-color: #365567;
+    color: white;
+}

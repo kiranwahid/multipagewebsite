@@ -1,0 +1,92 @@
+.footer{
+    width: calc(100% + 15rem);
+    height: 23.3125rem;
+    background-color: #486d7b;
+    margin-left: -7.5rem;
+    padding: 3.75rem 7.8125rem ;
+    color: #fff;
+    display: flex;
+    
+}
+.fashion {
+    margin-right: 157px;
+}
+
+.fashion h1{
+    font-size: 3.6063rem;
+    margin-bottom: 3.125rem;
+
+}
+
+.fashion p{
+    font-size: 1.4494rem;
+    margin-bottom: 16px;
+}
+
+.icon{
+    display: flex;
+    gap: 23px;
+}
+
+.shopDiv{
+    margin-right: 134px;
+}
+.companyDiv{
+    margin-right: 107px;
+}
+
+.shopDiv h1 , .companyDiv h1 , .submitDiv h1{
+font-size: 27.2px;
+font-weight: 600;
+margin-bottom: 26px;
+}
+.shopDiv ul , .companyDiv ul{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.shopDiv ul li , .companyDiv ul li{
+    font-size: 18px;
+}
+
+
+.input{
+    width: 331px;
+    height: 49px;
+    padding: 13px 0rem 13px 21px;
+    font-size: 18px;
+    background:transparent;
+    color: #fff;
+    border: .0625rem solid #fff;
+    outline: none;
+}
+
+.inputDiv{
+    position: relative;
+}
+.inputDiv button{
+    width: 6.75rem;
+    height: 3.0625rem;
+    color: black;
+    background: #b5ece7;
+    position: absolute;
+    right: 0;
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .footer{
+        flex-direction: column;
+        height: auto;
+        gap: 90px;
+    }
+    .inputDiv{
+        display: inline-block;
+    }
+}

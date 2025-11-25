@@ -1,0 +1,82 @@
+.hero {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.heroLeftDiv {
+  width: 50%;
+  height: 100%;
+  padding-top: 6.8125rem;
+}
+
+
+.heroLeftDiv h1 {
+  font-size: 6.25rem;
+  color: #365567;
+}
+
+.heroLeftDiv p {
+  font-size: 1.5rem;
+  color: #486d78;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 2rem;
+}
+
+.heroLeftDiv button {
+  width: 14.8125rem;
+  height: 3.5625rem;
+  font-size: 1.5rem;
+  background: #365567;
+  color: #fff;
+
+  &:hover {
+    background: #2b75a0;
+  }
+}
+
+
+.heroRightDiv{
+    width: 50%;
+    height: 100%;
+    padding-top: 6.8125rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.heroRightDivImage{
+    width: 400px;
+    height: 600px;
+    background: #486d78;
+    border-top-left-radius: 120px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 120px;
+    border-bottom-right-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (max-width: 768px) {
+  .hero{
+    flex-direction: column;
+  }
+  .heroLeftDiv{
+    width: 100%;
+    text-align: center;
+    padding-top: 4.375rem;
+  }
+  .heroRightDiv{
+    width: 70%;
+justify-content: center;
+padding-top: 4.375rem;
+  }
+  .heroRightDivImage{
+    width: 70%;
+    border-top-left-radius: 140px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 140px;
+    border-bottom-right-radius: 50px;
+  }
+}
